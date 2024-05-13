@@ -1,5 +1,5 @@
 # **Play Now**
-https://matanmaron.itch.io/othello
+https://github.com/matanmaron/Othello/releases
 
 # **Othello**
 ![image](https://img.itch.zone/aW1nLzcwMTc0MTkucG5n/347x500/0jy5PP.png)
