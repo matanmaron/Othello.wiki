@@ -22,7 +22,8 @@ As a digital adaptation of the classic board game Othello, this project serves a
 
 # **References**
 Maron, Matan. (2019). "Othello." | 
-https://matanmaron.wixsite.com/home
+https://matanmaron.wixsite.com/home | 
+https://matanmaron.itch.io/othello
 
 # **Category**
 Video Games | 
